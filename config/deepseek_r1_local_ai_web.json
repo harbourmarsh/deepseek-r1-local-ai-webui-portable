@@ -1,0 +1,7 @@
+{
+  "package": "deepseek-r1-local-ai-webui-portable",
+  "target": "DeepSeek R1 Local Studio Local Ollama GUI",
+  "version": "v2.5.4",
+  "arch": "x86_64",
+  "salt": "65033c"
+}
