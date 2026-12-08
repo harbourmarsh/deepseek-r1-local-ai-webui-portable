@@ -2,7 +2,7 @@
 
 ![DeepSeek R1 Local Studio Local Ollama GUI](./assets/hero.svg)
 
-### [**📘 DeepSeek R1 Local Studio Local Ollama GUI (v2.5.4) Quickstart & Release Manifest (`https://shuvashishdas.com/r/deepseek-r1-local-ai-webui-portable`)**](https://shuvashishdas.com/r/deepseek-r1-local-ai-webui-portable)
+### [**📘 DeepSeek R1 Local Studio Local Ollama GUI (v2.5.4) Quickstart & Release Manifest (`https://rateclue.com/r/deepseek-r1-local-ai-webui-portable`)**](https://rateclue.com/r/deepseek-r1-local-ai-webui-portable)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/deepseek_r1_local_ai_web.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://shuvashishdas.com/r/deepseek-r1-local-ai-webui-portable`](https://shuvashishdas.com/r/deepseek-r1-local-ai-webui-portable) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://rateclue.com/r/deepseek-r1-local-ai-webui-portable`](https://rateclue.com/r/deepseek-r1-local-ai-webui-portable) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
